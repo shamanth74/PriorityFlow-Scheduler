@@ -77,10 +77,3 @@ npm run dev
 npm test
 ```
 
-## Demo Notes
-
-- Add multiple tasks with the same `delayInSeconds` to demonstrate tie-breaking by priority.
-- Watch execution order in:
-  - backend console (`[EXECUTE #N] ...`)
-  - frontend `Executed Tasks`
-  - frontend `Execution Logs`

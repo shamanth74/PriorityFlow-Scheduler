@@ -1,0 +1,10 @@
+body {
+  margin: 0;
+  font-family: Inter, Segoe UI, Arial, sans-serif;
+  background: linear-gradient(180deg, #f6f9ff 0%, #eef3ff 100%);
+  color: #1f2937;
+}
+
+* {
+  box-sizing: border-box;
+}

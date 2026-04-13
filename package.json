@@ -1,0 +1,24 @@
+{
+  "name": "task_scheduler",
+  "version": "1.0.0",
+  "description": "",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "backend:dev": "node server.js",
+    "frontend:dev": "npm --prefix frontend run dev",
+    "dev:all": "concurrently \"npm run backend:dev\" \"npm run frontend:dev\"",
+    "test": "node --test"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "cors": "^2.8.6",
+    "express": "^5.2.1"
+  },
+  "devDependencies": {
+    "concurrently": "^9.2.1"
+  }
+}
